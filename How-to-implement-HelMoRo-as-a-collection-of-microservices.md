@@ -1,4 +1,11 @@
-### How to define a microservice:
+## Ground Rules
+* The packages aren't allowed to have dependencies on each other. This reduces coupling to a minimum.
+* Each package will be run as a microservice.
+* To push to main, testing needs to be implemented.
+
+---
+
+## How to define a microservice:
 * A service should be loosely coupled. It should have minimal dependence on other services. Any communication it does with other services should be over the exposed public interfaces (API, events, etc). Those interfaces also need to be designed to not expose internal details.
 
 * A service should have high cohesion. Closely related functionality should stay together in the same service. This minimizes chattiness between services.
